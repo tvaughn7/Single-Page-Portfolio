@@ -1,0 +1,19 @@
+/* CSS Variables */
+:root {
+    --menu-color: #4B644A;
+    --color-sage: #89A894;
+    --color-forest: #4B644A;
+    --color-dark-brown: #49393B;
+    --color-darkest: #341C1C;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Import partials */
+@import 'normalize';
+@import 'small';
+@import 'medium';
+@import 'large';

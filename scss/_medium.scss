@@ -1,0 +1,12 @@
+/* Medium Screen Styles */
+@media (min-width: 768px) {
+    nav ul li a {
+        img {
+            display: none;
+        }
+        
+        span {
+            display: block;
+        }
+    }
+}
